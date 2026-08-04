@@ -1,0 +1,6 @@
+{
+  "name": "Flutter App Studio",
+  "description": "Cross-platform Flutter mobile app environment with live interactive iOS and Android device previewers, Dart code generation, and project exporter.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
